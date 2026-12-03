@@ -1,0 +1,10 @@
+{
+  "note": "Giả thuyết: mosaic giúp mô hình khái quát tốt hơn ở nhiều vị trí.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"mosaic": 1},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
